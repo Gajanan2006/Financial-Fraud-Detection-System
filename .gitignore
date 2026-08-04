@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+
+model/fraud_model.pkl
+data/bank_fraud-selected-columns.csv
+*.csv.crswap
